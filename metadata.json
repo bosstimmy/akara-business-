@@ -1,0 +1,6 @@
+{
+  "name": "Akara Business",
+  "description": "An elegant, modern boutique landing page for ordering premium artisanal Akara in Ikeja, Lagos, Nigeria. Custom-build your Akara box ('Hold a Cara') and order directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
