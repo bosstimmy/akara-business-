@@ -71,18 +71,18 @@ export default function Hero({ onOpenBuilder, onScrollToSection }: HeroProps) {
           <div className="space-y-4">
             <h1 
               id="hero-main-title"
-              className="font-serif font-black text-4xl sm:text-5xl md:text-6xl text-brand-darkbrown leading-[1.1] tracking-tight"
+              className="font-serif font-extrabold text-4xl sm:text-5xl md:text-6xl text-brand-darkbrown leading-[1.08] tracking-tight"
             >
-              Lagos Street Food, <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-amber via-brand-accent to-brand-brown underline decoration-brand-amber/30 decoration-wavy">
-                Gourmet Elegance.
+              Artisanal Akara. <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-amber via-brand-accent to-brand-brown underline decoration-brand-amber/30 decoration-wavy italic font-normal">
+                Perfected for You.
               </span>
             </h1>
             <p 
               id="hero-description"
               className="font-sans text-brand-text text-base sm:text-lg max-w-xl leading-relaxed"
             >
-              Welcome to Akara Business, founded by Timilehin. We take the beloved West African bean cake, hand-beat it with passionate craftsmanship, and elevate it with exquisite fillings like molten cheese, seasoned prawns, and ginger-honey glaze. Delivered steaming hot in custom presentation boxes right across Ikeja.
+              Curated by Timilehin, Akara Business elevates the iconic golden bean food staple with pristine craftsmanship. Crispy on the outside, light and fluffy on the inside, and elevated with premium gourmet fillings. Hand-beaten daily and delivered hot across Ikeja.
             </p>
           </div>
 
@@ -139,39 +139,24 @@ export default function Hero({ onOpenBuilder, onScrollToSection }: HeroProps) {
             {/* Background Texture & Warm Lighting overlay */}
             <div className="absolute inset-0 bg-gradient-to-tr from-brand-amber/5 via-transparent to-brand-accent/5 pointer-events-none" />
 
-            {/* Steaming Gourmet Plate Mock Card */}
-            <div className="relative h-60 w-full bg-gradient-to-br from-brand-soft to-brand-beige/60 rounded-2xl overflow-hidden flex items-center justify-center">
-              <div className="absolute top-3 left-3 bg-brand-cream/90 backdrop-blur-sm px-2.5 py-1 rounded-lg text-[10px] font-bold text-brand-brown shadow-sm flex items-center gap-1">
-                <Flame className="w-3 h-3 text-brand-amber fill-brand-amber" /> HOT FRY
+            {/* Steaming Gourmet Plate Mock Card with Real Premium Akara Image */}
+            <div className="relative h-60 w-full rounded-2xl overflow-hidden group">
+              <img 
+                src="https://images.unsplash.com/photo-1547058881-aa0edd92aab3?auto=format&fit=crop&w=800&q=80"
+                alt="Gourmet Golden Akara Fritters with Spicy Dipping Sauce"
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
+              
+              <div className="absolute top-3 left-3 bg-brand-cream/95 backdrop-blur-sm px-2.5 py-1 rounded-lg text-[10px] font-bold text-brand-brown shadow-sm flex items-center gap-1">
+                <Flame className="w-3.5 h-3.5 text-brand-amber fill-brand-amber animate-pulse" /> FRESH & HOT
               </div>
               
-              {/* Steaming rings simulation */}
-              <div className="absolute w-32 h-32 bg-brand-amber/10 rounded-full animate-ping pointer-events-none" style={{ animationDuration: '4s' }} />
-              
-              {/* Beautiful layered illustration representation of an elegant plate of Akara */}
-              <div className="relative flex flex-col items-center">
-                {/* Platter representation */}
-                <div className="w-48 h-48 bg-brand-brown rounded-full shadow-2xl flex items-center justify-center border-4 border-brand-brown/10 relative transform rotate-6 hover:rotate-12 transition-transform duration-500">
-                  <div className="absolute inset-2 border border-brand-cream/10 rounded-full"></div>
-                  {/* Golden Akara pieces */}
-                  <div className="absolute -top-1 left-8 w-14 h-14 bg-gradient-to-br from-brand-amber to-brand-accent rounded-full shadow-md flex items-center justify-center border-2 border-brand-amber/60">
-                    <div className="w-10 h-10 border border-brand-cream/20 rounded-full border-dashed"></div>
-                  </div>
-                  <div className="absolute top-12 left-16 w-16 h-16 bg-gradient-to-br from-brand-amber to-brand-brown rounded-full shadow-md flex items-center justify-center border-2 border-brand-amber/60 transform scale-110 z-10">
-                    <div className="w-12 h-12 border border-brand-cream/20 rounded-full border-dashed"></div>
-                  </div>
-                  <div className="absolute top-20 left-4 w-15 h-15 bg-gradient-to-br from-brand-amber to-brand-darkbrown rounded-full shadow-md flex items-center justify-center border-2 border-brand-amber/60">
-                    <div className="w-11 h-11 border border-brand-cream/20 rounded-full border-dashed"></div>
-                  </div>
-                  {/* Pepper slices & garnish details */}
-                  <div className="absolute top-6 left-12 w-2 h-2 bg-red-600 rounded-full"></div>
-                  <div className="absolute top-16 left-22 w-3 h-3 bg-red-600 rounded-full"></div>
-                  <div className="absolute top-26 left-8 w-2.5 h-2.5 bg-emerald-600 rounded-full"></div>
-                  {/* Center sauce cup */}
-                  <div className="w-12 h-12 bg-red-700 rounded-full border-2 border-brand-cream/50 shadow-inner flex items-center justify-center text-white text-[10px] font-bold z-20">
-                    🌶️
-                  </div>
-                </div>
+              <div className="absolute bottom-3 left-3 text-white">
+                <span className="text-[10px] font-mono tracking-wider bg-brand-amber px-2.5 py-1 rounded-full uppercase font-bold text-white shadow-sm">
+                  Akara Royale
+                </span>
               </div>
             </div>
 
